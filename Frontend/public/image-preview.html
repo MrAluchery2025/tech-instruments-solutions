@@ -1,0 +1,84 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TECH INSTRUMENTS - Image Preview</title>
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    background: #f5f3ed;
+}
+
+h1 {
+    color: #174d38;
+    margin: 0 0 24px;
+    font-size: 24px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+figure {
+    margin: 0;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,.08);
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+
+@media (max-width: 650px) {
+    body {
+        padding: 14px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    img {
+        height: 280px;
+    }
+}
+</style>
+</head>
+<body>
+<h1>TECH INSTRUMENTS SOLUTIONS — Image Preview</h1>
+<div class="gallery">
+    <figure>
+        <img src="images/WhatsApp%20Image%202026-12-15%20at%2019.43.49.jpeg" alt="WhatsApp Image 2026-12-15 at 19.43.49.jpeg">
+    </figure>
+    <figure>
+        <img src="images/WhatsApp%20Image%202026-12-15%20at%2019.43.53.jpeg" alt="WhatsApp Image 2026-12-15 at 19.43.53.jpeg">
+    </figure>
+    <figure>
+        <img src="images/WhatsApp%20Image%202026-12-15%20at%2019.43.54.jpeg" alt="WhatsApp Image 2026-12-15 at 19.43.54.jpeg">
+    </figure>
+    <figure>
+        <img src="images/WhatsApp%20Image%202026-12-15%20at%2019.43.55.jpeg" alt="WhatsApp Image 2026-12-15 at 19.43.55.jpeg">
+    </figure>
+</div>
+</body>
+</html>
+
